@@ -1,26 +1,3 @@
-# adult	belongs_to_collection	budget	genres	homepage	id	imdb_id	original_language	original_title	overview	popularity	poster_path	production_companies	production_countries	release_date	revenue	runtime	spoken_languages	status	tagline	title	video	vote_average	vote_count
-# FALSE	{'id': 10194, 'name': 'Toy Story Collection', 'poster_path': '/7G9915LfUQ2lVfwMEEhDsn3kT4B.jpg', 'backdrop_path': '/9FBwqcd9IRruEDUrTdcaafOMKUq.jpg'}	30000000	[{'id': 16, 'name': 'Animation'}, {'id': 35, 'name': 'Comedy'}, {'id': 10751, 'name': 'Family'}]	http://toystory.disney.com/toy-story	862	tt0114709	en	Toy Story	Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences.	21.946943	/rhIRbceoE9lR4veEXuwCC2wARtG.jpg	[{'name': 'Pixar Animation Studios', 'id': 3}]	[{'iso_3166_1': 'US', 'name': 'United States of America'}]	30/10/1995	373554033	81	[{'iso_639_1': 'en', 'name': 'English'}]	Released		Toy Story	FALSE	7.7	5415
-
-# Column	Meaning	Useful?
-# title	Movie title	✅
-# genres	Animation, Comedy, Family	✅ Very useful
-# overview	Movie description/story	✅ Very useful
-# belongs_to_collection	Movie series, e.g. Toy Story Collection	✅ Useful
-
-# original_language	Original language	✅ Optional
-# production_companies	Pixar, Disney, etc.	✅ Optional
-# tagline	Short movie slogan	✅ Optional
-
-# popularity	Popularity score	✅ For ranking
-# vote_average	Average rating	✅ For ranking
-# vote_count	Number of votes	✅ For ranking
-
-# budget, revenue	Financial information	❌ Usually not needed
-# poster_path	Poster location	✅ Later for UI
-# homepage, imdb_id	External links/IDs	❌ Not for ML
-
-
-
 import kagglehub
 import pandas as pd
 import ast
