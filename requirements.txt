@@ -1,0 +1,5 @@
+streamlit
+pandas
+kagglehub
+sentence-transformers
+scikit-learn
